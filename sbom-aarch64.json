@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T11:31:14Z",
+  "generated": "2026-12-11T03:25:34Z",
   "image": "texturecraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.7.3",
       "arch": "aarch64",
-      "generated": "2026-12-10T11:30:12Z",
+      "generated": "2026-12-11T03:24:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
