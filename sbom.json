@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T10:27:54Z",
+  "generated": "2026-12-29T21:34:59Z",
   "image": "texturecraft",
   "tags": {
     "latest-amd64": {
       "app_version": "0.7.4",
       "arch": "amd64",
-      "generated": "2026-12-26T10:27:12Z",
+      "generated": "2026-12-29T21:34:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_3,3"
+            "version": "1.30.9_4,3"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           }
         ],
         "go": [],
